@@ -39,6 +39,7 @@ Jalankan dari folder yang sama dengan `stok.csv`.
 nama,stok,harga
 Beras 5 kg,24,68000
 ```
+## Screenshot Aplikasi
 
 ![App Screenshot](./assets/ss1.png)
 ![App Screenshot](./assets/ss2.png)

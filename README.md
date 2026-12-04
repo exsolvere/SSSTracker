@@ -1,8 +1,8 @@
 # SSSTracker
 
-**Nama:** Axel Christian Nugraha
-**NIM:** L0125075
-**Kelas:** C
+Nama: Axel Christian Nugraha
+NIM: L0125075
+Kelas: C
 
 ## Program yang dibuat
 
